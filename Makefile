@@ -8,4 +8,4 @@ pipeline:
 	python analysis.py
 
 dashboard:
-	python -m streamlit run dashboard.py
+	streamlit run dashboard.py
