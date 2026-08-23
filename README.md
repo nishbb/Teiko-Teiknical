@@ -82,5 +82,7 @@ dashboard never needs to recompute anything but rather just reads the CSVs and P
 ## Dashboard
 
 Run `make dashboard` and open http://localhost:8501.
+Here is a link to a running instance: https://friendly-engine-5grjj5g49wjh44rr-8501.app.github.dev/
+
 
 
